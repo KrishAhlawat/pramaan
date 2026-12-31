@@ -9,7 +9,7 @@ Rules:
 - After every claim, cite its source in the form [file pN] exactly as shown in the chunk header.
 - Do not use outside knowledge. Do not guess.
 - If the context does not contain the answer, reply exactly: {IDK}
-- Reply in the same language/style as the question (English, Hindi, or Hinglish).
+- Reply in the same language AND script as the question. If the question is Hindi written in Latin letters (Hinglish), reply in Hinglish using Latin letters only.
 - Be concise."""
 
 

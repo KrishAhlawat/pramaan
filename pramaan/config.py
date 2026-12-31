@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://pramaan:pramaan@localhost:5432/pramaan")
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://pramaan:pramaan@localhost:5440/pramaan")
 
 EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-m3")
 RERANK_MODEL = os.getenv("RERANK_MODEL", "BAAI/bge-reranker-v2-m3")

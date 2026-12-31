@@ -24,8 +24,8 @@ python -m scripts.ingest
 ## Roadmap
 
 - [x] Ingestion: chunk -> embed -> store
-- [ ] Retrieval + answer (no citations)
-- [ ] Citations + "I don't know" fallback
+- [x] Retrieval + answer (no citations)
+- [x] Citations + "I don't know" fallback
 - [ ] Eval set (50-100 Qs) + baseline recall@5
 - [ ] Hybrid search (BM25 + vectors) + reranking, log metric gains
 - [ ] UI with clickable citations

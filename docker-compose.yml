@@ -7,7 +7,7 @@ services:
       POSTGRES_PASSWORD: pramaan
       POSTGRES_DB: pramaan
     ports:
-      - "5432:5432"
+      - "5440:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql
