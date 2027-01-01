@@ -30,7 +30,6 @@ def main(docs_dir: Path) -> None:
                 print(f"skip {path.name}: no extractable text")
                 continue
 
-            conn.execute("DELETE FROM chunks WHERE source = %s", (path.name,))
             for i in tqdm(range(0, len(chunks), BATCH), desc=path.name):
                 batch = chunks[i : i + BATCH]
                 vectors = embed([c.content for c in batch])
