@@ -24,7 +24,9 @@ def main(docs_dir: Path) -> None:
     with connect() as conn:
         for path in files:
             chunks = chunk_file(path)
+            conn.execute("DELETE FROM chunks WHERE source = %s", (path.name,))
             if not chunks:
+                conn.commit()
                 print(f"skip {path.name}: no extractable text")
                 continue
 
